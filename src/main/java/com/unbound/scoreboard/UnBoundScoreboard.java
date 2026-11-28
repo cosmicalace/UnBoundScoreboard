@@ -1,5 +1,6 @@
 package com.unbound.scoreboard;
 
+import io.papermc.paper.scoreboard.numbers.NumberFormat;
 import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;
 import org.bukkit.OfflinePlayer;
@@ -34,7 +35,7 @@ public final class UnBoundScoreboard extends JavaPlugin implements Listener {
     private final Map<UUID, Scoreboard> playerBoards = new HashMap<>();
     private final Map<UUID, List<Team>> playerLineTeams = new HashMap<>();
     private final Set<UUID> disabledPlayers = new HashSet<>();
-    private final DecimalFormat moneyFormat = new DecimalFormat("#,##0.##");
+    private final DecimalFormat moneyFormat = new DecimalFormat("#,##0.00");
 
     private Object economyProvider;
     private Method economyBalanceMethod;
@@ -91,6 +92,7 @@ public final class UnBoundScoreboard extends JavaPlugin implements Listener {
         String title = color(getConfig().getString("scoreboard.title", "&3&l< UnBound >"));
         Objective objective = board.registerNewObjective("unbound", "dummy", title);
         objective.setDisplaySlot(DisplaySlot.SIDEBAR);
+        objective.numberFormat(NumberFormat.blank());
 
         List<String> lines = getConfig().getStringList("scoreboard.lines");
         List<Team> teams = new ArrayList<>();
@@ -141,6 +143,7 @@ public final class UnBoundScoreboard extends JavaPlugin implements Listener {
         Objective objective = board.getObjective("unbound");
         if (objective != null) {
             objective.setDisplayName(color(getConfig().getString("scoreboard.title", "&3&l< UnBound >")));
+            objective.numberFormat(NumberFormat.blank());
         }
     }
 
