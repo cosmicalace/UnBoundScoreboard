@@ -1,0 +1,21 @@
+name: UnBoundScoreboard
+version: 1.0.0
+main: com.unbound.scoreboard.UnBoundScoreboard
+api-version: '26.3'
+author: UnBound
+description: Custom UnBound survival scoreboard.
+softdepend: [Vault]
+
+commands:
+  ubscoreboard:
+    description: Toggle or reload the UnBound scoreboard.
+    usage: /ubscoreboard [on|off|reload]
+    aliases: [unboundscoreboard, ubs]
+
+permissions:
+  unboundscoreboard.use:
+    description: Allows a player to toggle their own scoreboard.
+    default: true
+  unboundscoreboard.admin:
+    description: Allows reloading the scoreboard configuration.
+    default: op
