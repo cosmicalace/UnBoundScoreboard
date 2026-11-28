@@ -1,0 +1,29 @@
+# UnBoundScoreboard configuration
+# Color codes use the & symbol.
+
+settings:
+  update-interval-ticks: 20
+  server-name: "UnBound"
+
+scoreboard:
+  title: "&3&l< UnBound >"
+  lines:
+    - "&8&m----------------"
+    - "&7Player: &f%player_name%"
+    - "&7Playtime: &b%playtime%"
+    - ""
+    - "&7Balance: &a$%vault_balance%"
+    - "&7Kills: &c%player_kills%"
+    - "&7Deaths: &c%player_deaths%"
+    - ""
+    - "&7Ping: &b%player_ping%ms"
+    - "&7Online: &a%server_online%&7/&f%server_max_players%"
+    - "&8&m----------------"
+
+messages:
+  prefix: "&8[&3UnBound&8] &r"
+  enabled: "&aYour scoreboard is now enabled."
+  disabled: "&cYour scoreboard is now disabled."
+  reloaded: "&aConfiguration reloaded."
+  no-permission: "&cYou don't have permission to do that."
+  usage: "&7Usage: &f/ubscoreboard [on|off|reload]"
