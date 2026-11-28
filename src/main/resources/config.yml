@@ -6,9 +6,9 @@ settings:
   server-name: "UnBound"
 
 scoreboard:
-  title: "&3&l< UnBound >"
+  title: "&b&l< UnBound >"
   lines:
-    - "&8&m----------------"
+    - "&b&m----------------"
     - "&7Player: &f%player_name%"
     - "&7Playtime: &b%playtime%"
     - ""
@@ -18,10 +18,10 @@ scoreboard:
     - ""
     - "&7Ping: &b%player_ping%ms"
     - "&7Online: &a%server_online%&7/&f%server_max_players%"
-    - "&8&m----------------"
+    - "&b&m----------------"
 
 messages:
-  prefix: "&8[&3UnBound&8] &r"
+  prefix: "&8[&bUnBound&8] &r"
   enabled: "&aYour scoreboard is now enabled."
   disabled: "&cYour scoreboard is now disabled."
   reloaded: "&aConfiguration reloaded."
